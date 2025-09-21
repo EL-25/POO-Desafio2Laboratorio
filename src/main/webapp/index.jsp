@@ -41,7 +41,7 @@
 <body>
 <div class="contenedor">
     <h2>Bienvenido al Sistema Editorial</h2>
-    <p>Seleccione un módulo para continuar:</p>
+    <p>Selecciona un módulo para continuar:</p>
     <ul>
         <li><a href="AutorServlet?action=listar">Gestión de Autores</a></li>
         <li><a href="CategoriaServlet?action=listar">Gestión de Categorías</a></li>

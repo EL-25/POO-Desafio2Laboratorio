@@ -3,10 +3,12 @@ package com.editorial.editorialweb.servlets;
 import com.editorial.editorialweb.beans.*;
 import com.editorial.editorialweb.dao.*;
 import jakarta.servlet.*;
+import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.*;
 import java.io.IOException;
 import java.util.List;
 
+@WebServlet("/MaterialServlet")
 public class MaterialServlet extends HttpServlet {
     protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
         MaterialDAO dao = new MaterialDAO();

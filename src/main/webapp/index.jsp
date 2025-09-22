@@ -45,7 +45,7 @@
     <ul>
         <li><a href="AutorServlet?action=listar">Gestión de Autores</a></li>
         <li><a href="CategoriaServlet?action=listar">Gestión de Categorías</a></li>
-        <li><a href="MaterialServlet?accion=listar">Gestión de Materiales</a></li>
+        <li><a href="MaterialServlet?action=listar">Gestión de Materiales</a></li>
     </ul>
 </div>
 </body>
